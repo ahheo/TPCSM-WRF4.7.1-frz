@@ -16,6 +16,6 @@ Ref.
 Yang, K., Yang, J., Zhaoye, P., Zhang, F., Zhang, G. and Wang, C. (2023) **Optimization and Validation of Soil Frozen‐Thawing Parameterizations in Noah‐MP**, *Journal of Geophysical Research: Atmospheres*, 128(23). DOI:[10.1029/2022jd038217](https://doi.org/10.1029/2022JD038217).
 
 ## WRF4.7.1
-See [README-WRF.4.7.1.md](README-WRF.4.7.1.md).
+See [README-WRF4.7.1.md](README-WRF4.7.1.md).
 
 Note: This version use NoahMP 4.x as a submodule. From version 4.8.0, submodule NoahMP is updated to 5.x.
