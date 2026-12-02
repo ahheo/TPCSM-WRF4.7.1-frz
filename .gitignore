@@ -14,6 +14,7 @@
 *.o
 *.mod
 *.a
+*.swp
 configure.wrf*
 *.backup
 *.f90
@@ -28,6 +29,7 @@ real
 tc
 ideal
 wrf
+!wrf/
 
 # Model inputs/outputs
 wrfbdy_d*
