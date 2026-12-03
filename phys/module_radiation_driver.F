@@ -2095,14 +2095,14 @@ CONTAINS
                      SWDNB=SWDNB,SWDNBC=SWDNBC,                        &
                      LWUPB=LWUPB,LWUPBC=LWUPBC,                        &
                      LWDNB=LWDNB,LWDNBC=LWDNBC,                        &
-!>>>CL: for rad_3t
+!>>>CL: for rad_3dt
                      RAD_3DT_OPT=RAD_3DT_OPT,U_CAI=u_cai,V_CAI=v_cai,  &! xu zhou for rad_3dt
                      W_CAI=w_cai,DIF_CAI=dif_cai,REF_CAI=ref_cai,      &! xu zhou for rad_3dt
 !<<<CL
                      SWCF=SWCF,LWCF=LWCF,OLR=RLWTOA,CEMISS=CEMISS,     &
                      TAUCLDC=TAUCLDC,TAUCLDI=TAUCLDI,COSZR=COSZR,      &
                      GSW=GSW,GLW=GLW,XLAT=XLAT,XLONG=XLONG,            &
-!>>>CL: for rad_3t
+!>>>CL: for rad_3dt
                      SWREF=SWREF,                                      &! xu zhou for rad_3dt
 !<<<CL
                      ALBEDO=ALBEDO,t_phy=t,TSK=TSK,EMISS=EMISS         &
@@ -2118,7 +2118,7 @@ CONTAINS
                     ,SWNIRDIR=swnirdir ,SWNIRDIF=swnirdif              &  !fds ssib swr comp (06/2010)
                     ,SF_SURFACE_PHYSICS=sf_surface_physics             &  !fds
                     ,SWDDIR=swddir,SWDDIF=swddif,SWDDNI=swddni         &  !amontornes-bcodina (2014-04-20)
-!>>>CL: for rad_3t
+!>>>CL: for rad_3dt
                     ,SWDDIRC=swddirc,swddifc=swddifc                   &! xu zhou for rad_3dt
                     ,COSIN=cosin,AZIMU_CAI=azimu_cai                   &! xu zhou for rad_3dt
                     ,COSZEN_CC=coszen_cc,HRANG_CC=hrang_cc             &! xu zhou for rad_3dt
@@ -2610,14 +2610,14 @@ CONTAINS
                      SWDNB=SWDNB,SWDNBC=SWDNBC,                        &
                      LWUPB=LWUPB,LWUPBC=LWUPBC,                        &
                      LWDNB=LWDNB,LWDNBC=LWDNBC,                        &
-!>>>CL: for rad_3t
+!>>>CL: for rad_3dt
                      RAD_3DT_OPT=RAD_3DT_OPT,U_CAI=u_cai,V_CAI=v_cai,  &! xu zhou for rad_3dt
                      W_CAI=w_cai,DIF_CAI=dif_cai,REF_CAI=ref_cai,      &! xu zhou for rad_3dt
 !<<<CL
                      SWCF=SWCF,LWCF=LWCF,OLR=RLWTOA,CEMISS=CEMISS,     &
                      TAUCLDC=TAUCLDC,TAUCLDI=TAUCLDI,COSZR=COSZR,      &
                      GSW=GSW,GLW=GLW,XLAT=XLAT,XLONG=XLONG,            &
-!>>>CL: for rad_3t
+!>>>CL: for rad_3dt
                      SWREF=SWREF,                                      &! xu zhou for rad_3dt
 !<<<CL
                      ALBEDO=ALBEDO,t_phy=t,TSK=TSK,EMISS=EMISS         &
@@ -2633,7 +2633,7 @@ CONTAINS
                     ,SWNIRDIR=swnirdir ,SWNIRDIF=swnirdif              &  !fds ssib swr comp (06/2010)
                     ,SF_SURFACE_PHYSICS=sf_surface_physics             &  !fds
                     ,SWDDIR=swddir,SWDDIF=swddif,SWDDNI=swddni         &  !amontornes-bcodina (2014-04-20)
-!>>>CL: for rad_3t
+!>>>CL: for rad_3dt
                     ,SWDDIRC=swddirc,swddifc=swddifc                   &! xu zhou for rad_3dt
                     ,COSIN=cosin,AZIMU_CAI=azimu_cai                   &! xu zhou for rad_3dt
                     ,COSZEN_CC=coszen_cc,HRANG_CC=hrang_cc             &! xu zhou for rad_3dt
