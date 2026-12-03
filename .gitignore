@@ -17,6 +17,7 @@
 *.swp
 configure.wrf*
 *.backup
+*.backup.*
 *.f90
 
 # Out-of-source build locations
